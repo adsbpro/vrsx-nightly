@@ -1,17 +1,17 @@
 {
-  "tag": "v0.9.0-051220261601-nightly",
+  "tag": "v0.9.0-071220261002-nightly",
   "channel": "nightly",
   "baseVersion": "0.9.0",
-  "version": "0.9.0-051220261601-nightly",
-  "buildDateUtc": "2026-12-05 16:01:34",
-  "buildDateDisplay": "05-12-2026 16:01 Z",
+  "version": "0.9.0-071220261002-nightly",
+  "buildDateUtc": "2026-12-07 10:02:54",
+  "buildDateDisplay": "07-12-2026 10:02 Z",
   "sourceRepository": "VirtualRadar.Modern",
   "sourceCommit": "c40805114b4dc1f964578210b6ebe9ccdbc47e71",
   "sourceDirty": true,
   "artifacts": [
-    "VRSX-v0.9.0-051220261601-nightly-osx-arm64.zip",
-    "VRSX-v0.9.0-051220261601-nightly-linux-x64.zip",
-    "VRSX-v0.9.0-051220261601-nightly-linux-arm64.zip",
-    "VRSX-v0.9.0-051220261601-nightly-win-x64.zip"
+    "VRSX-v0.9.0-071220261002-nightly-osx-arm64.zip",
+    "VRSX-v0.9.0-071220261002-nightly-linux-x64.zip",
+    "VRSX-v0.9.0-071220261002-nightly-linux-arm64.zip",
+    "VRSX-v0.9.0-071220261002-nightly-win-x64.zip"
   ]
 }
