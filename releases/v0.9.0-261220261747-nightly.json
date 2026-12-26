@@ -1,0 +1,17 @@
+{
+  "tag": "v0.9.0-261220261747-nightly",
+  "channel": "nightly",
+  "baseVersion": "0.9.0",
+  "version": "0.9.0-261220261747-nightly",
+  "buildDateUtc": "2026-12-26 17:47:15",
+  "buildDateDisplay": "26-12-2026 17:47 Z",
+  "sourceRepository": "vrsx",
+  "sourceCommit": "2887baadecd966472acf044f924c8d3e84808a8c",
+  "sourceDirty": false,
+  "artifacts": [
+    "VRSX-v0.9.0-261220261747-nightly-osx-arm64.zip",
+    "VRSX-v0.9.0-261220261747-nightly-linux-x64.zip",
+    "VRSX-v0.9.0-261220261747-nightly-linux-arm64.zip",
+    "VRSX-v0.9.0-261220261747-nightly-win-x64.zip"
+  ]
+}
